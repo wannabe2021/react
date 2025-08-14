@@ -270,6 +270,7 @@ export function convertInspectedElementBackendToFrontend(
     errors,
     warnings,
     suspendedBy,
+    unknownSuspenders,
     nativeTag,
   } = inspectedElementBackend;
 
@@ -313,6 +314,7 @@ export function convertInspectedElementBackendToFrontend(
       hydratedSuspendedBy == null // backwards compat
         ? []
         : hydratedSuspendedBy.map(backendToFrontendSerializedAsyncInfo),
+    unknownSuspenders,
     nativeTag,
   };
 
